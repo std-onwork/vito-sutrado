@@ -15,7 +15,7 @@ Building internal dashboards, operational mini apps, and automation utilities fo
 ---
 
 ## 🛠️ Stack & Tooling
-* **Languages & Web:** HTML5, CSS3, JavaScript, Python, Google Apps Script
+* **Languages & Web:** HTML5, CSS3, JavaScript, Python, Google Apps Script, NodeJS
 * **Data & Spreadsheets:** Google Sheets, SheetJS, Structured CSV/XLSX Pipelines, API Integrations
 * **AI & Coding Workflows:** Google Antigravity IDE, OpenCode, Gemini CLI, Gemini API, MausBot
 * **ERP & Reporting Context:** Odoo ERP (v17) operational workflows & governed warehouse reporting
