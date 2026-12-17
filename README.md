@@ -1,5 +1,5 @@
 
-# Hi, Welcome, This is a space to store std-onwork's projects.
+# Hi, Welcome! This is a space to store std-onwork's projects
 
 **Operational Reporting & Internal Tools Builder** | Manufacturing & ERP Data Workflows  
 Building internal dashboards, operational mini apps, and automation utilities for cable manufacturing operations.
